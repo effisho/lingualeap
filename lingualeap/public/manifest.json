@@ -1,0 +1,17 @@
+{
+  "name": "LinguaLeap by Afoh Ephesians N — English, Spanish, French, German, Italian and Portuguese in 10 minutes a day",
+  "short_name": "LinguaLeap",
+  "description": "Learn English, Spanish, French, German, Italian and Portuguese in ten minutes a day with an AI tutor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
